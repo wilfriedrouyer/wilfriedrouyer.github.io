@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.downloady",
+      "sha256_cert_fingerprints": ["54:65:EC:00:3F:2E:9B:47:F7:4D:76:BE:15:0C:91:81:5C:01:4C:DE:84:BE:6A:59:52:E9:1A:D6:E8:46:B7:A0"]
+    }
+  }
+]

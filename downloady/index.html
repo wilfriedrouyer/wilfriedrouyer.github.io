@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Invitation</title>
+    <link rel="stylesheet" href="invitation.css" />
+  </head>
+  <body>
+    <main>
+      <p id="empty">Ouvrez le lien reçu dans votre invitation.</p>
+      <section id="agent" hidden>
+        <h1>Downloady Agent</h1>
+        <p>Sur l'ordinateur à relier, téléchargez le programme puis ouvrez-le.</p>
+        <p><a class="button" href="agent/DownloadyAgent-1.4.0.exe" rel="noreferrer">Télécharger pour Windows</a></p>
+      </section>
+      <section id="invitation" hidden>
+        <h1>Vous êtes invité</h1>
+        <p>1. Installez l'application.</p>
+        <p><a class="button" href="downloady.apk" rel="noreferrer">Télécharger Downloady</a></p>
+        <p>2. Une fois installée, rouvrez le lien de votre invitation : tout sera rempli.</p>
+        <p>Sinon, touchez « J'ai une invitation » et saisissez ce code :</p>
+        <p id="code"></p>
+      </section>
+      <noscript><p>Activez JavaScript pour afficher votre invitation.</p></noscript>
+    </main>
+    <script src="invitation.js"></script>
+  </body>
+</html>
